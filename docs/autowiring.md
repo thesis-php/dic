@@ -14,9 +14,9 @@ use Thesis\Dic;
 use Thesis\Dic\Module;
 use function Typhoon\Type\objectT;
 
-final readonly class CacheModule implements Dic
+final readonly class CacheModule implements Module
 {
-    public function configure(Dic $dic): void
+    public function configure(Dic $dic): mixed
     {
         $dic
             ->object(RedisCache::class)

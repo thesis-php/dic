@@ -69,7 +69,7 @@ use Thesis\Dic\Module;
 
 final readonly class ConsoleModule implements Module
 {
-    public function configure(Dic $dic)
+    public function configure(Dic $dic): mixed
     {
         $logger = $dic->object(NullLogger::class);
     
